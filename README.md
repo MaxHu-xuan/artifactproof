@@ -319,6 +319,10 @@ Windows PowerShell:
 py -3 examples\run_demo.py
 ```
 
+Run it now, within your browser:
+
+[![Run the ArtifactProof demo on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/MaxHu-xuan/artifactproof?entrypoint=examples/run_demo.py)
+
 Expected output:
 
 ```json
